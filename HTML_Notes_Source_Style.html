@@ -1,0 +1,87 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HTML Notes</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#fff;font-family:Arial,Helvetica,sans-serif}.slide{width:100%;min-height:100vh;aspect-ratio:16/9;page-break-after:always;padding:7vw 8vw;background:#10243e;display:flex;flex-direction:column;justify-content:flex-start;position:relative;overflow:hidden}.title{font-size:clamp(24px,3vw,48px);color:#ffb43e;font-weight:700;margin:0 0 5vh}.desc{font-size:clamp(16px,1.8vw,28px);line-height:1.55;font-weight:600;color:#e8eef7;margin-bottom:3vh}.code{font-family:monospace;font-size:clamp(15px,1.8vw,28px);line-height:1.65;white-space:pre-wrap;color:#f4f7ff}.notes{margin-top:4vh;color:#49cce5;font-size:clamp(15px,1.7vw,26px);line-height:1.6}.code .tag{color:#4bd1eb}.code .attr{color:#81d779}@media print{body{background:white}.slide{width:297mm;height:210mm;min-height:0;aspect-ratio:auto;padding:22mm 24mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}.title{font-size:34pt}.desc{font-size:21pt}.code{font-size:20pt}.notes{font-size:18pt}} </style></head><body><section class="slide"><h1 class="title">Basic HTML Page</h1><div class="desc"><!DOCTYPE html></div><div class="desc">HTML5 document</div><div class="desc"><html></div><div class="desc">root of document</div><div class="desc"><head></div><div class="desc">metadata</div><div class="desc"><title></div><div class="desc">page title</div><div class="desc"><body></div><div class="desc">content rendered by browser</div><div class="desc"><p></div><div class="desc">paragraph tag</div><div class="code">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;p&gt;hello world&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</div></section><section class="slide"><h1 class="title">Quick Points 🚀</h1><div class="code">HTML tag is parent of head &amp; body tag
+Most HTML elements have opening &amp; closing tags with content in between
+Some tags have no content in between, eg - &lt;br&gt;
+Inspect Element / View Page Source</div></section><section class="slide"><h1 class="title">iframe Tag</h1><div class="desc">Website inside website</div><div class="code">&lt;iframe src="link"&gt;&lt;/iframe&gt;</div></section><section class="slide"><h1 class="title">Select</h1><div class="code">&lt;select name="city" id="city"&gt;
+  &lt;option value="Delhi"&gt;Delhi&lt;/option&gt;
+  &lt;option value="Mumbai"&gt;Mumbai&lt;/option&gt;
+  &lt;option value="Banglore"&gt;Bangalore&lt;/option&gt;
+&lt;/select&gt;</div></section><section class="slide"><h1 class="title">Checkbox</h1><div class="code">&lt;label for="id1"&gt;
+  &lt;input type="checkbox" value="class X" name="class" id="id1"&gt;
+&lt;/label&gt;
+&lt;label for="id2"&gt;
+  &lt;input type="checkbox" value="class X" name="class" id="id2"&gt;
+&lt;/label&gt;</div></section><section class="slide"><h1 class="title">Class & Id</h1><div class="code">&lt;div id="id1" class="group1"&gt;&lt;/div&gt;
+&lt;div id="id2" class="group1"&gt;&lt;/div&gt;</div></section><section class="slide"><h1 class="title">Label</h1><div class="code">&lt;label for="id1"&gt;
+  &lt;input type="radio" value="class X" name="class" id="id1"&gt;
+&lt;/label&gt;
+&lt;label for="id2"&gt;
+  &lt;input type="radio" value="class X" name="class" id="id2"&gt;
+&lt;/label&gt;</div></section><section class="slide"><h1 class="title">Form Element : Input</h1><div class="code">&lt;input type="text" placeholder="Enter Name"&gt;</div></section><section class="slide"><h1 class="title">Action in Form</h1><div class="desc">Action attribute defines what action needs to be performed when a form is submitted</div><div class="code">&lt;form action="/action.php"&gt;</div></section><section class="slide"><h1 class="title">Form in HTML</h1><div class="desc">Forms are used to collect data from the user</div><div class="desc">Eg - sign up / login / help requests / contact me</div><div class="code">&lt;form&gt;
+  form content
+&lt;/form&gt;</div></section><section class="slide"><h1 class="title">thead & tbody in Tables</h1><div class="code">&lt;thead&gt;
+  table head
+&lt;/thead&gt;
+&lt;tbody&gt;
+  table body
+&lt;/tbody&gt;</div></section><section class="slide"><h1 class="title">Caption in Tables</h1><div class="code">&lt;caption&gt;Student Data&lt;/caption&gt;</div></section><section class="slide"><h1 class="title">Tables in HTML</h1><div class="desc"><tr></div><div class="desc">table row</div><div class="desc"><td></div><div class="desc">table data</div><div class="desc"><th></div><div class="desc">table header</div><div class="code">&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Roll No&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Shradha&lt;/td&gt;
+    &lt;td&gt;1664&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</div></section><section class="slide"><h1 class="title">Tables in HTML</h1><div class="code">Tables are used to represent real life table data.
+&lt;tr&gt;
+used to display table row
+&lt;td&gt;
+used to display table data
+&lt;th&gt;
+used to display table header</div></section><section class="slide"><h1 class="title">List in HTML</h1><div class="desc">Lists are used to represent real life list data</div><div class="code">Unordered
+&lt;ul&gt;
+  &lt;li&gt;Apple&lt;/li&gt;
+  &lt;li&gt;Mango&lt;/li&gt;
+&lt;/ul&gt;
+Ordered
+&lt;ol&gt;
+  &lt;li&gt;Apple&lt;/li&gt;
+  &lt;li&gt;Mango&lt;/li&gt;
+&lt;/ol&gt;</div></section><section class="slide"><h1 class="title">Level Pro</h1><div class="code"></div></section><section class="slide"><h1 class="title">Project 1</h1><div class="code">Add your image on the home page &amp; useful links to your Github/Linkedin Profiles.
+Also, improve your project layout.</div></section><section class="slide"><h1 class="title">Span Tag</h1><div class="desc">Span is a container used for other HTML elements</div><div class="desc">Inline Element (takes width as per size)</div><div class="code">&lt;span&gt;</div></section><section class="slide"><h1 class="title">Div Tag</h1><div class="desc">Div is a container used for other HTML elements</div><div class="desc">Block Element (takes full width)</div><div class="code">&lt;div&gt;</div></section><section class="slide"><h1 class="title">Revisiting Image Tag</h1><div class="desc">set height</div><div class="desc">set width</div><div class="code">&lt;img src="link" height="50px"&gt;
+&lt;img src="link" width="50px"&gt;</div></section><section class="slide"><h1 class="title">Revisiting Anchor Tag</h1><div class="desc">new tab</div><div class="desc">clickable pic</div><div class="code">&lt;a href="https://google.com" target="_main"&gt;Google&lt;/a&gt;
+&lt;a href="https://google.com"&gt;&lt;img src="link"&gt;&lt;/a&gt;</div></section><section class="slide"><h1 class="title">Inside Main Tag</h1><div class="code">&lt;section&gt;
+For a section on your page
+&lt;article&gt;
+For an article on your page
+&lt;aside&gt;
+For content aside main content (ads)</div></section><section class="slide"><h1 class="title">Page Layout Techniques</h1><div class="code">using Semantic tags for layout
+using the Right Tags
+&lt;header&gt;
+&lt;main&gt;
+&lt;footer&gt;</div></section><section class="slide"><h1 class="title">Create pages: Education, Experience & Projects</h1><div class="code">&amp; link these with your home page</div></section><section class="slide"><h1 class="title">Pre Tag</h1><div class="desc">Used to display text as it is (without ignoring spaces & next line)</div><div class="code">&lt;pre&gt;
+This is a sample
+text.
+&lt;/pre&gt;</div></section><section class="slide"><h1 class="title">Subscript & Superscript Tag</h1><div class="desc">Used to display a horizontal rule, used to separate content</div><div class="code">&lt;sub&gt;subscript&lt;/sub&gt;
+H₂O
+&lt;sup&gt;superscript&lt;/sup&gt;
+A² + B²</div></section><section class="slide"><h1 class="title">Hr Tag</h1><div class="desc">Used to display a horizontal rule, used to separate content</div><div class="code">&lt;hr&gt;</div></section><section class="slide"><h1 class="title">Big & Small Tags</h1><div class="desc">Used to display big & small text on your page</div><div class="code">&lt;big&gt;Big&lt;/big&gt;
+&lt;small&gt;Small&lt;/small&gt;</div></section><section class="slide"><h1 class="title">Bold, Italic & Underline Tags</h1><div class="desc">Used to highlight text on your page</div><div class="code">&lt;b&gt;Bold&lt;/b&gt;
+&lt;i&gt;Italic&lt;/i&gt;
+&lt;u&gt;Underline&lt;/u&gt;</div></section><section class="slide"><h1 class="title">Br Tag</h1><div class="desc">Used to add next line (line break) to your page</div><div class="code">&lt;br&gt;</div></section><section class="slide"><h1 class="title">Image Tag</h1><div class="desc">Used to add images to your page</div><div class="code">&lt;img src="image.png" alt="Random Image"&gt;</div></section><section class="slide"><h1 class="title">Anchor Tag</h1><div class="desc">Used to add links to your page</div><div class="code">&lt;a href="https://google.com"&gt;Google&lt;/a&gt;</div></section><section class="slide"><h1 class="title">Paragraph Tag</h1><div class="desc">Used to add paragraphs in HTML</div><div class="code">&lt;p&gt;This is a sample paragraph&lt;/p&gt;</div></section><section class="slide"><h1 class="title">Heading Tag</h1><div class="desc">Used to display headings in HTML</div><div class="desc">h1</div><div class="desc">most important</div><div class="desc">h6</div><div class="desc">least important</div><div class="code">&lt;h1&gt;
+&lt;h2&gt;
+&lt;h3&gt;
+&lt;h4&gt;
+&lt;h5&gt;
+&lt;h6&gt;</div></section><section class="slide"><h1 class="title">Basic HTML Tags</h1><div class="desc">HTML Attributes</div><div class="desc">Attributes are used to add more information to the tag</div><div class="code">&lt;html lang="en"&gt;</div></section><section class="slide"><h1 class="title">Project 1</h1><div class="code">Create a File for your Portfolio Page</div></section><section class="slide"><h1 class="title">HTML is NOT case sensitive</h1><div class="code">&lt;html&gt; = &lt;HTML&gt;
+&lt;head&gt; = &lt;HEAD&gt;
+&lt;body&gt; = &lt;BODY&gt;</div></section><section class="slide"><h1 class="title">Comments in HTML</h1><div class="desc">This is part of code that should not be parsed</div><div class="code">&lt;!-- This is an HTML Comment --&gt;</div></section></body></html>
